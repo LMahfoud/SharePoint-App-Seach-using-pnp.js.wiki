@@ -1,0 +1,1 @@
+# This App use the search service of SharePoint.
